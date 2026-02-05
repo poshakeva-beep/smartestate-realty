@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Kontakt - SmartEstate Realty">
+  <meta name="author" content="Twoje Imię i Nazwisko">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>SmartEstate Realty</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="offers.html">Oferty</a>
+    <a href="appearance.html">Style domów</a>
+    <a href="about.html">O nas</a>
+    <a href="contact.html">Kontakt</a>
+
+    <button class="lang-btn" data-lang-set="pl">PL</button>
+    <button class="lang-btn" data-lang-set="en">EN</button>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2 data-lang="contact">Kontakt</h2>
+
+    <form id="contactForm" novalidate>
+      <fieldset>
+        <legend>Formularz kontaktowy</legend>
+
+        <label for="name">Imię i nazwisko:</label><br>
+        <input type="text" id="name" name="name" required pattern=".{3,}">
+        <br><br>
+
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="topic">Temat:</label><br>
+        <select id="topic" name="topic" required>
+          <option value="">-- Wybierz temat --</option>
+          <option value="buy">Kupno nieruchomości</option>
+          <option value="rent">Wynajem</option>
+          <option value="sell">Sprzedaż</option>
+        </select>
+        <br><br>
+
+        <label for="message">Wiadomość:</label><br>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <br><br>
+
+        <button type="submit" class="btn">Wyślij</button>
+      </fieldset>
+    </form>
+
+    <p id="formMessage"></p>
+  </section>
+  <section>
+  <h2>Kontakt dla Inwestorów i Spraw Korporacyjnych</h2>
+<div class="contact-grid">
+  <article>
+    <h3>Zadzwoń do nas</h3>
+    <p>
+      Masz pytania dotyczące inwestowania w Realty Income lub posiadanych akcji?<br>
+      Zadzwoń bezpłatnie: <strong>+48 265 830 566</strong>
+    </p>
+
+    <p>
+      W sprawach związanych z nieruchomościami i innymi sprawami korporacyjnymi:<br>
+      Zadzwoń bezpłatnie: <strong>+48 901 345 876</strong>
+    </p>
+  </article>
+
+  <article>
+    <h3>Napisz do nas e-mail</h3>
+    <p>
+      Aby otrzymać pakiet dla inwestorów, prosimy przesłać swój adres pocztowy na:<br>
+      <strong>ir@SmartEstateRealty.com</strong>
+    </p>
+
+    <p>
+      W sprawach związanych z Programem Zakupu Bezpośredniego Akcji i Reinvestycji Dywidend:<br>
+      <strong>irdrip@SmartEstateRealty.com</strong>
+    </p>
+  </article>
+
+  <article>
+    <h3>Computershare — Agent Transferowy</h3>
+    <p>
+      Computershare może odpowiedzieć na wszystkie pytania dotyczące Twoich akcji Realty Income.
+    </p>
+
+    <p>
+      Zadzwoń bezpłatnie: <strong>+48 456 768 987</strong><br>
+      Odwiedź: 
+      <a href="https://www.computershare.com" target="_blank">
+        computershare.com
+      </a>
+    </p>
+
+    <p>
+      Adres korespondencyjny:<br>
+      Computershare<br>
+      P.O. Box 90134<br>
+      </p>
+  </article>
+
+  <article>
+    <h3>Najczęściej zadawane pytania </h3>
+    <p>
+      Odwiedź ten link, aby zobaczyć FAQ podzielone na kategorie:
+      <a href="https://www.computershare.com" target="_blank">
+        computershare.com
+      </a>
+    </p>
+  </article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 SmartEstate Realty</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
